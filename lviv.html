@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Приватна швидка допомога Львів — виклик бригади 24/7 | Medical Car</title>
+<meta name="description" content="Приватна швидка медична допомога у Львові та області. Виклик лікаря і медсестри додому, невідкладна допомога, госпіталізація, медичне транспортування, чергування на заходах. Реанімобілі, робота 24/7.">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":["MedicalBusiness","EmergencyService"],
+      "@id":"https://medical-car.com/#organization-lviv",
+      "name":"Medical Car",
+      "description":"Приватна швидка медична допомога у Львові: виклик бригади додому, невідкладна допомога, виїзд лікаря та медичної сестри, госпіталізація, медичне транспортування пацієнтів, чергування на заходах.",
+      "url":"https://medical-car.com/",
+      "telephone":"+380988870303",
+      "email":"ambulance@medical-car.com",
+      "areaServed":[
+        {"@type":"City","name":"Львів"},
+        {"@type":"AdministrativeArea","name":"Львівська область"}
+      ],
+      "openingHoursSpecification":{
+        "@type":"OpeningHoursSpecification",
+        "dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens":"00:00","closes":"23:59"
+      },
+      "availableService":[
+        {"@type":"Service","name":"Виклик приватної швидкої допомоги"},
+        {"@type":"Service","name":"Виїзд лікаря додому"},
+        {"@type":"Service","name":"Виїзд медичної сестри додому"},
+        {"@type":"Service","name":"Госпіталізація пацієнта"},
+        {"@type":"Service","name":"Медичне транспортування пацієнтів"},
+        {"@type":"Service","name":"Чергування швидкої допомоги на заходах"}
+      ]
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://medical-car.com/pryvatna-shvydka-dopomoga-lviv/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"Скільки коштує виклик приватної швидкої у Львові?","acceptedAnswer":{"@type":"Answer","text":"Вартість складається зі складу бригади, відстані, обсягу допомоги на місці та потреби підняти чи спустити пацієнта сходами. Підсумкову суму ви чуєте ще в розмові з диспетчером, до того як машина рушила. Прихованих доплат після виклику немає."}},
+        {"@type":"Question","name":"Як швидко приїде бригада?","acceptedAnswer":{"@type":"Answer","text":"У межах Львова зазвичай 15–30 хвилин, у передмісті та області довше, залежно від відстані. Орієнтир диспетчер називає одразу, враховуючи район і ситуацію на дорогах. Якщо вільних бригад немає, вам скажуть про це прямо."}},
+        {"@type":"Question","name":"Чи працюєте вночі?","acceptedAnswer":{"@type":"Answer","text":"Так. Служба працює цілодобово, 365 днів на рік. Уночі на лінії чергують бригади так само, як удень."}},
+        {"@type":"Question","name":"Чи можна викликати швидку за місто?","acceptedAnswer":{"@type":"Answer","text":"Так, ми виїжджаємо в Львівську область: Винники, Брюховичі, Сокільники, Зимну Воду, Пустомити, Дубляни, Городок, Жовкву та інші населені пункти. Час подачі більший, вартість залежить від кілометражу."}},
+        {"@type":"Question","name":"Чи перевозите лежачих пацієнтів?","acceptedAnswer":{"@type":"Answer","text":"Так. Перевезення лежачих хворих — окремий напрям служби: ноші, підйом і спуск сходами, киснева підтримка в дорозі, супровід медичного персоналу."}},
+        {"@type":"Question","name":"Чи можна оплатити карткою?","acceptedAnswer":{"@type":"Answer","text":"Так, ми приймаємо оплату карткою й переказом, для організацій працюємо за договором із безготівковим розрахунком."}},
+        {"@type":"Question","name":"Чи працюєте у святкові дні?","acceptedAnswer":{"@type":"Answer","text":"Так. Різдво, Великдень, новорічні свята — бригади на лінії. Саме у свята навантаження на державну службу найбільше, тому виклики до нас у ці дні звичні."}},
+        {"@type":"Question","name":"Чи перевозите дітей?","acceptedAnswer":{"@type":"Answer","text":"Так. Дитину транспортуємо у супроводі одного з батьків або законного представника, з відповідними засобами фіксації та дозуванням препаратів за віком і вагою."}},
+        {"@type":"Question","name":"Чи можна викликати лікаря додому без швидкої?","acceptedAnswer":{"@type":"Answer","text":"Так, це окрема послуга. Лікар приїжджає легковим автомобілем на планову консультацію, огляд і призначення, коли реанімобіль не потрібен."}},
+        {"@type":"Question","name":"Чи можна замовити медичний супровід за кордон?","acceptedAnswer":{"@type":"Answer","text":"Так. Через Львів проходять основні маршрути до Польщі та далі в Європу. Ми організовуємо супровід автомобілем через пункти пропуску і супровід пацієнта під час перельоту."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --blue:#1a4395;
+  --blue-dark:#12306c;
+  --cyan:#45b1e8;
+  --red:#ed3c63;
+  --ink:#232d37;
+  --ink-soft:#4a5561;
+  --line:#e3e7ed;
+  --bg-soft:#f4f6f9;
+  --white:#fff;
+  --font:Gilroy,"Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif;
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:64px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--white);
+     font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px;border-radius:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 var(--s5)}
+
+/* демо-стрічка */
+.demo{background:#2b2f36;color:#fff;font-size:13px;letter-spacing:.02em;text-align:center;padding:7px var(--s4)}
+.demo b{color:#ffd166}
+
+/* верхня панель */
+.topbar{background:var(--blue-dark);color:#cfe0ff;font-size:14px}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);min-height:42px;flex-wrap:wrap}
+.topbar a{color:#fff}
+.msgr{display:flex;gap:var(--s3);align-items:center}
+.msgr span{opacity:.85}
+.lang{display:flex;gap:var(--s2)}
+.lang a{padding:2px 8px;border-radius:3px;font-size:13px}
+.lang a[aria-current]{background:rgba(255,255,255,.16)}
+
+/* хедер */
+header.site{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
+header.site .wrap{display:flex;align-items:center;gap:var(--s5);min-height:78px}
+.logo{display:flex;align-items:center;gap:var(--s3);flex:0 0 auto}
+.logo img{width:132px;height:44px;object-fit:contain}
+.logo .fallback{font-weight:800;color:var(--blue);font-size:21px;letter-spacing:-.01em}
+nav.main{margin-left:auto;display:flex;gap:var(--s5);flex-wrap:wrap}
+nav.main a{color:var(--ink);font-size:15px;font-weight:500;padding:6px 0;border-bottom:2px solid transparent}
+nav.main a:hover{color:var(--blue);border-bottom-color:var(--cyan);text-decoration:none}
+nav.main a[aria-current]{color:var(--blue);border-bottom-color:var(--blue)}
+.tel{flex:0 0 auto;font-weight:800;font-size:18px;color:var(--blue);white-space:nowrap}
+
+/* стрічка міст */
+.cities{background:var(--bg-soft);border-bottom:1px solid var(--line);font-size:14px}
+.cities .wrap{display:flex;gap:var(--s5);padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+.cities a{color:var(--ink-soft)}
+.cities a:hover{color:var(--blue)}
+
+/* хлібні крихти */
+.crumbs{font-size:13px;color:#8a939e;padding:var(--s4) 0 0}
+.crumbs a{color:#8a939e}
+
+/* герой */
+.hero{background:linear-gradient(180deg,#f7f9fc 0%,#eef3fa 100%);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:var(--s7);align-items:center;
+            padding-top:var(--s7);padding-bottom:var(--s7)}
+h1{font-size:38px;line-height:1.18;letter-spacing:-.02em;margin:0 0 var(--s4);font-weight:800}
+.hero .lead{font-size:19px;color:var(--ink-soft);margin:0 0 var(--s5);max-width:62ch}
+.btns{display:flex;gap:var(--s3);flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:var(--s2);padding:15px 28px;border-radius:6px;
+     font-weight:700;font-size:16px;border:2px solid transparent;cursor:pointer;
+     transition:background .18s ease-out,color .18s ease-out,transform .12s ease-out}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn-primary{background:var(--red);color:#fff}
+.btn-primary:hover{background:#d32d53}
+.btn-ghost{background:#fff;color:var(--blue);border-color:var(--blue)}
+.btn-ghost:hover{background:var(--blue);color:#fff}
+.hero-media{background:#dde6f3;border-radius:10px;aspect-ratio:4/3;display:flex;align-items:center;
+            justify-content:center;color:#7d8ea6;font-size:14px;text-align:center;padding:var(--s5);
+            border:1px dashed #b7c6dc}
+
+/* контент */
+main{padding:var(--s7) 0 var(--s8)}
+.content{max-width:74ch}
+.content p{margin:0 0 var(--s4)}
+h2{font-size:27px;line-height:1.25;letter-spacing:-.015em;margin:var(--s7) 0 var(--s4);font-weight:800}
+h2:first-child{margin-top:0}
+h3{font-size:20px;line-height:1.3;margin:var(--s6) 0 var(--s3);font-weight:700}
+.content ul,.content ol{margin:0 0 var(--s4);padding-left:22px}
+.content li{margin-bottom:10px}
+.content ol{counter-reset:step;list-style:none;padding-left:0}
+.content ol li{position:relative;padding-left:46px;margin-bottom:var(--s4)}
+.content ol li::before{counter-increment:step;content:counter(step);position:absolute;left:0;top:1px;
+  width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:15px;
+  display:flex;align-items:center;justify-content:center}
+
+/* виноска-виклик */
+.callout{background:#fff5f7;border-left:4px solid var(--red);border-radius:0 8px 8px 0;
+         padding:var(--s5);margin:var(--s6) 0}
+.callout p{margin:0 0 var(--s3)}
+.callout p:last-child{margin:0}
+.callout .big{font-weight:800;font-size:19px}
+
+/* смуга довіри */
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4);
+       margin:var(--s6) 0;padding:0;list-style:none}
+.trust li{background:var(--bg-soft);border:1px solid var(--line);border-radius:8px;
+          padding:var(--s4) var(--s5);margin:0;font-size:15.5px;line-height:1.5}
+.trust b{display:block;color:var(--blue);margin-bottom:2px}
+
+/* відгуки */
+.reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4);margin:var(--s5) 0}
+.rev{border:1px dashed #b7c6dc;background:#f7f9fc;border-radius:8px;padding:var(--s5);
+     font-size:15px;color:#6b7785}
+.rev .ph{font-weight:700;color:var(--blue);display:block;margin-bottom:var(--s2)}
+
+/* попередження */
+.warn{background:#fffbea;border:1px solid #f0dfa8;border-radius:8px;padding:var(--s4) var(--s5);margin:var(--s5) 0}
+.warn p{margin:0}
+/* юридична примітка */
+.legal{background:var(--bg-soft);border:1px solid var(--line);border-radius:8px;
+       padding:var(--s4) var(--s5);margin:var(--s5) 0;font-size:15.5px;color:var(--ink-soft)}
+.legal p{margin:0}
+
+/* таблиця */
+.tbl-scroll{overflow-x:auto;margin:var(--s5) 0;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:16px}
+th,td{text-align:left;padding:13px var(--s4);border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--blue);color:#fff;font-weight:700;border-bottom:none}
+tbody tr:nth-child(even){background:#fafbfd}
+tbody td:first-child{font-weight:600;white-space:nowrap}
+
+/* переваги */
+.perks{list-style:none;padding:0;margin:var(--s5) 0;display:grid;
+       grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4)}
+.perks li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:var(--s4) var(--s5);
+          margin:0;transition:border-color .18s ease-out,box-shadow .18s ease-out}
+.perks li:hover{border-color:var(--cyan);box-shadow:0 3px 14px rgba(26,67,149,.08)}
+.perks b{display:block;margin-bottom:var(--s1);color:var(--blue)}
+
+/* FAQ */
+details.faq{border:1px solid var(--line);border-radius:8px;margin-bottom:10px;background:#fff}
+details.faq[open]{border-color:#c9d6ea}
+details.faq summary{cursor:pointer;padding:16px var(--s5);font-weight:700;font-size:17px;
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:var(--s4)}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";font-size:24px;font-weight:600;color:var(--blue);line-height:1;flex:0 0 auto}
+details.faq[open] summary::after{content:"–"}
+details.faq summary:hover{color:var(--blue)}
+details.faq .a{padding:0 var(--s5) var(--s4);color:var(--ink-soft)}
+details.faq .a p{margin:0}
+
+/* прайс-блок */
+.price{margin:var(--s5) 0}
+.price td.sum{font-weight:700;color:var(--blue);white-space:nowrap}
+.price .fill{background:#fff6d9;border:1px dashed #d9b64a;border-radius:4px;padding:1px 10px;color:#8a6d16;font-weight:700}
+
+/* фото-заглушки в тексті */
+.shot{background:#dde6f3;border:1px dashed #b7c6dc;border-radius:10px;aspect-ratio:16/9;
+      display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;
+      color:#6b7785;font-size:14px;text-align:center;padding:var(--s5);margin:var(--s6) 0}
+.shot b{color:#41577a;font-size:15px}
+.shot span{color:#7d8ea6}
+
+/* форма заявки */
+.leadform{background:var(--bg-soft);border:1px solid var(--line);border-radius:10px;padding:var(--s6);margin:var(--s7) 0}
+.leadform h2{margin-top:0}
+.leadform .row{display:grid;grid-template-columns:1fr 1fr auto;gap:var(--s3);margin-top:var(--s4)}
+.leadform input{font:inherit;font-size:16px;padding:14px var(--s4);border:1px solid #c6cfdb;border-radius:6px;background:#fff;color:var(--ink);width:100%}
+.leadform input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(26,67,149,.14)}
+.leadform .hint{font-size:14px;color:var(--ink-soft);margin:var(--s3) 0 0}
+@media (max-width:640px){.leadform .row{grid-template-columns:1fr}}
+
+/* підпис рецензента */
+.byline{border-top:1px solid var(--line);margin-top:var(--s7);padding-top:var(--s4);
+        font-size:14.5px;color:var(--ink-soft);display:flex;gap:var(--s4);flex-wrap:wrap}
+.byline b{color:var(--ink)}
+
+/* фінальний CTA */
+.cta-final{background:var(--blue);color:#fff;border-radius:10px;padding:var(--s7);margin-top:var(--s7)}
+.cta-final h2{margin:0 0 var(--s4);color:#fff;font-size:28px}
+.cta-final p{color:#d6e2f8;margin:0 0 var(--s4);max-width:68ch}
+.cta-final .btns{margin-top:var(--s5)}
+.cta-final .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta-final .btn-ghost:hover{background:#fff;color:var(--blue)}
+.cta-final .phone{display:block;margin-top:var(--s5);font-size:26px;font-weight:800;color:#fff}
+
+/* футер */
+footer.site{background:var(--ink);color:#aab4c0;padding:var(--s7) 0 var(--s5);font-size:15px;margin-top:var(--s8)}
+footer.site .cols{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:var(--s7)}
+footer.site h4{color:#fff;font-size:16px;margin:0 0 var(--s4);font-weight:700}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:10px}
+footer.site a{color:#aab4c0}
+footer.site a:hover{color:#fff}
+footer.site .fphone{color:#fff;font-size:21px;font-weight:800;display:block;margin-bottom:var(--s3)}
+.copy{border-top:1px solid #39424e;margin-top:var(--s6);padding-top:var(--s4);font-size:13px;color:#7d8896}
+
+/* плаваюча кнопка дзвінка (мобільна) */
+.callbar{display:none}
+
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:var(--s5)}
+  .hero-media{aspect-ratio:16/9}
+  nav.main{display:none}
+  h1{font-size:31px}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  h1{font-size:26px}
+  h2{font-size:23px}
+  .perks,.trust,.reviews{grid-template-columns:1fr}
+  footer.site .cols{grid-template-columns:1fr}
+  .cta-final{padding:var(--s5)}
+  main{padding-bottom:96px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;
+    border-top:1px solid var(--line);padding:10px var(--s4);gap:10px;
+    box-shadow:0 -3px 14px rgba(0,0,0,.08)}
+  .callbar .btn{flex:1;justify-content:center;padding:13px 10px;font-size:15px}
+  .topbar .wrap{justify-content:center}
+  .msgr{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<div class="demo">
+  <b>ДЕМО-МАКЕТ.</b> Верстка показує, як текст виглядатиме в шаблоні medical-car.com. Це не робоча сторінка сайту.
+</div>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="msgr">
+      <span>Цілодобово, без вихідних</span>
+      <span>·</span>
+      <a href="#">Viber</a><a href="#">Telegram</a><a href="#">WhatsApp</a>
+    </div>
+    <div class="lang">
+      <a href="#" aria-current="page">Укр</a><a href="#">Рус</a><a href="#">Eng</a>
+    </div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Medical Car, головна сторінка">
+      <img src="https://medical-car.com/wp-content/uploads/2024/06/logo-medical-05.png"
+           alt="Medical Car" width="132" height="44"
+           onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'fallback',textContent:'Medical Car'}))">
+    </a>
+    <nav class="main" aria-label="Головне меню">
+      <a href="https://medical-car.com/">Головна</a>
+      <a href="https://medical-car.com/category/poslugi/">Послуги</a>
+      <a href="https://medical-car.com/gallery/">Наші автомобілі</a>
+      <a href="https://medical-car.com/price/">Ціни</a>
+      <a href="https://medical-car.com/category/statti/">Блог</a>
+      <a href="https://medical-car.com/vidguki/">Відгуки</a>
+      <a href="#" aria-current="page">Львів</a>
+      <a href="https://medical-car.com/kontakty/">Контакти</a>
+    </nav>
+    <a class="tel" href="tel:+380988870303">+38 (098) 887 03 03</a>
+  </div>
+</header>
+
+<div class="cities">
+  <div class="wrap">
+    <a href="#">Дніпро</a><a href="#">Харків</a><a href="#">Київ</a>
+    <a href="#">Одеса</a><a href="#">Львів</a><a href="#">Житомир</a>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="crumbs" style="padding-top:0"><a href="#">Головна</a> › <a href="#">Послуги</a> › Приватна швидка допомога Львів</p>
+      <h1>Приватна швидка медична допомога у Львові</h1>
+      <p class="lead">Цілодобовий виклик бригади по Львову та області. Сучасні реанімобілі, лікарі та парамедики, швидкий виїзд, невідкладна допомога вдома, госпіталізація й медичне транспортування пацієнта.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="tel:+380988870303">Викликати швидку</a>
+        <a class="btn btn-ghost" href="#zayavka">Залишити заявку</a>
+      </div>
+    </div>
+    <div class="hero-media">Фото реанімобіля Medical Car<br>(1200×900)</div>
+  </div>
+</section>
+
+<main>
+  <div class="wrap">
+    <article class="content">
+
+      <p>О другій ночі у батька тиск 190 на 110, а він каже, що зараз усе минеться. У дитини температура 39,4 не збивається другу годину. Бабуся впала у ванній і не може підвестися сама, а підняти її вдвох страшно: раптом перелом.</p>
+
+      <p>Ситуації різні, а розвиток однаковий. Спершу родина шукає симптоми в телефоні, потім починає сперечатися, чи варто взагалі когось турбувати, і врешті вирішує почекати до ранку.</p>
+
+      <p>Частина станів до ранку не чекає. Гіпертонічний криз може закінчитися інсультом. Інфекція в літньої людини за ніч розгортається в пневмонію. Після удару головою симптоми з’являються за кілька годин, і виявляють їх уже тоді, коли допомагати складніше й довше.</p>
+
+      <p>Medical Car — приватна служба швидкої медичної допомоги. У Львові ми працюємо цілодобово. Бригади виїжджають в усі шість районів міста — Галицький, Личаківський, Франківський, Сихівський, Залізничний, Шевченківський. Область для нас так само звична робота. Винники, Брюховичі, Сокільники, Зимна Вода, Рудно, Дубляни, Пустомити, Городок, Жовква — це маршрути, якими їздимо постійно.</p>
+
+      <p>Бригада приїжджає на реанімобілі з дефібрилятором, апаратом ШВЛ, монітором пацієнта, кисневою підтримкою й інфузійним обладнанням. Через це допомогу починають не в лікарні, а у вашій квартирі, і продовжують у дорозі, якщо пацієнта таки треба госпіталізувати. Ми маємо досвід міжнародних медичних перевезень, тож найскладніші транспортування — теж наш профіль.</p>
+
+      <div class="callout">
+        <p class="big">🚑 Потрібна допомога просто зараз?</p>
+        <p>Зателефонуйте, бригада готова до виїзду. Ви називаєте адресу й описуєте стан, диспетчер визначає потрібний склад бригади, машина вирушає. Поради, що робити до її приїзду, ви отримаєте ще під час розмови.</p>
+        <p><a class="btn btn-primary" href="tel:+380988870303" style="margin-top:8px">+38 (098) 887 03 03</a></p>
+      </div>
+
+      <ul class="trust">
+        <li><b>Ліцензія на медичну практику</b>Служба працює офіційно, з договором і документами. <a href="https://medical-car.com/liczenziya/">Переглянути ліцензію</a></li>
+        <li><b>Львів і вся область</b>Місто, передмістя та райцентри: Пустомити, Городок, Жовква, Новояворівськ, Стрий, Дрогобич, Самбір, Червоноград.</li>
+        <li><b>Відгуки пацієнтів</b>Історії людей, до яких уже виїжджала бригада. <a href="https://medical-car.com/vidguki/">Читати відгуки</a></li>
+      </ul>
+
+      <h2>Наші послуги</h2>
+      <p>Державна швидка виїжджає на життєзагрозливі стани і робить це безкоштовно. У критичній ситуації телефонувати треба саме на 103. Складніше з тим, що під критерії екстреного виклику не підпадає. Гіпертонічний криз без утрати свідомості. Температура в літньої людини. Загострення хронічної хвороби, потреба перевезти лежачого родича з лікарні додому, крапельниця за призначенням лікаря. Такі виклики або чекають у черзі, або не приймаються взагалі. Саме сюди виїжджає приватна швидка допомога у Львові.</p>
+      <p>Платною швидкою ви купуєте гарантію виїзду. Ваш дзвінок ніхто не сортує за критеріями екстреності й не ставить у чергу за іншими: бригада приїде саме до вас і саме зараз. Швидка медична допомога у Львові в такому форматі закриває проміжок між екстреним викликом на 103 і записом до сімейного лікаря на післязавтра.</p>
+
+      <h3>Виклик приватної швидкої допомоги</h3>
+      <p>Базова послуга — невідкладна допомога за викликом. Бригада з медичним обладнанням і повною укладкою препаратів приїжджає за адресою, оглядає пацієнта й надає допомогу на місці. Склад бригади залежить від того, що ви опишете диспетчеру, — фельдшерська, лікарська або реанімаційна.</p>
+      <p>Виклик приватної швидкої у Львові має сенс, коли:</p>
+      <ul>
+        <li>стан погіршується, але ви не впевнені, наскільки це критично;</li>
+        <li>103 не приймає виклик або називає час очікування, який вас не влаштовує;</li>
+        <li>пацієнт літній, лежачий чи маломобільний і фізично не доїде до лікарні самотужки;</li>
+        <li>потрібен огляд і рішення саме зараз, а не запис до сімейного лікаря на завтра;</li>
+        <li>ви за кермом не в тому стані, щоб везти рідну людину самостійно;</li>
+        <li>важлива приватність і спокійна обстановка вдома.</li>
+      </ul>
+
+      <h3>Невідкладна медична допомога вдома</h3>
+      <p>Більшість станів, з якими до нас телефонують, знімаються на місці — без поїздки до стаціонару. Найчастіші приводи:</p>
+      <ul>
+        <li><b>висока температура</b>, яка не збивається жарознижувальними — у дитини, літньої людини або дорослого на тлі хронічної хвороби;</li>
+        <li><b>сильний біль</b> — головний, у животі, спині, суглобах, після травми;</li>
+        <li><b>підвищений тиск</b>: гіпертонічний криз із головним болем, нудотою, миготінням в очах;</li>
+        <li><b>алергічна реакція</b> — висип, набряк, реакція на ліки, укус комахи чи харчовий продукт;</li>
+        <li><b>різке погіршення самопочуття</b>: слабкість, запаморочення, задишка, сильне серцебиття, зневоднення після отруєння чи кишкової інфекції.</li>
+      </ul>
+      <p>Бригада вимірює тиск, пульс, сатурацію й температуру, за показаннями знімає ЕКГ і перевіряє рівень цукру, робить ін’єкцію або ставить крапельницю. А далі найважливіше. Лікар пояснює родині, що це було, за яких ознак телефонувати знову і до якого спеціаліста йти потім.</p>
+      <div class="warn">
+        <p>Є стани, за яких правильна відповідь не «оглянути вдома», а негайно везти в лікарню: підозра на інсульт чи інфаркт, утрата свідомості, судоми, сильна кровотеча, травма голови. Бригада наполягатиме саме на госпіталізації. Збоку це схоже на спробу «продати додаткову послугу», але інших безпечних варіантів у таких станах немає.</p>
+      </div>
+
+      <h3>Виїзд лікаря додому</h3>
+      <p>Окремий формат для ситуацій, коли реанімобіль не потрібен, а лікар потрібен. Лікар оглядає, вислуховує, вимірює показники, ставить попередній діагноз, призначає лікування й за потреби направляє на обстеження. Лікар приїжджає легковим автомобілем і оглядає пацієнта без поспіху, з яким доводиться миритися на прийомі в поліклініці.</p>
+      <p>Виклик лікаря додому у Львові замовляють для літніх батьків, які не можуть дістатися до клініки, для лежачих пацієнтів після операції чи інсульту, для людей із високою температурою, яких не варто вести в чергу, і для повторного огляду після виписки зі стаціонару.</p>
+
+      <h3>Виїзд медичної сестри</h3>
+      <p>Коли лікарські призначення вже є, а виконувати їх нікому. Медична сестра приїжджає за адресою й робить процедури вдома:</p>
+      <ul>
+        <li><b>ін’єкції</b> — внутрішньом’язові, підшкірні, внутрішньовенні, разові або курсом;</li>
+        <li><b>крапельниці</b> — інфузійна терапія за призначенням лікаря, з контролем стану під час процедури;</li>
+        <li><b>забір аналізів</b> — кров із вени, матеріал для лабораторних досліджень без поїздки в лабораторію;</li>
+        <li><b>перев’язки</b> — обробка післяопераційних ран, трофічних виразок, пролежнів, догляд за катетером і стомою.</li>
+      </ul>
+      <p>Для родин, які доглядають лежачого пацієнта, це часто найзатребуваніша послуга. Курс уколів чи щоденні перев’язки закриваються візитами медсестри, і людину не доводиться нікуди переміщувати.</p>
+
+      <h3>Госпіталізація</h3>
+      <p>Ми не просто привозимо пацієнта до дверей приймального відділення. Місце в лікарні узгоджується заздалегідь, поки бригада ще в дорозі, — щоб людину чекали, а не оформлювали в загальній черзі.</p>
+      <ul>
+        <li><b>у державні лікарні Львова</b> — за профілем захворювання й за наявністю місць;</li>
+        <li><b>у приватні клініки</b> — коли родина обирає конкретний заклад або потрібне швидке оформлення;</li>
+        <li><b>супровід пацієнта</b> — медичний працівник залишається поруч від квартири до палати, включно з підйомом і спуском сходами та передачею лікарю приймального відділення.</li>
+      </ul>
+      <p>Ще одне, суто львівське. У центрі багато будинків старого фонду: вузькі гвинтові сходи, високі стелі, четвертий поверх без ліфта. Спустити звідти людину на ношах виходить не завжди, тому бригада бере крісло для транспортування. Коли диспетчер питає про поверх і ліфт, це не для протоколу — від відповіді залежить, що саме вивантажать із машини.</p>
+
+      <p>Переведення з однієї лікарні в іншу теж наша робота. Між відділеннями, з районної лікарні до обласної, зі Львова до клініки в іншому місті.</p>
+
+      <h3>Медичне транспортування</h3>
+      <p>Перевезення пацієнта, який не може їхати звичайним транспортом: реанімобіль із ношами, кисневою підтримкою, монітором і медичним супроводом у дорозі. Ми транспортуємо:</p>
+      <ul>
+        <li>лежачих хворих — по місту, між містами та за кордон;</li>
+        <li>пацієнтів після інсульту, зокрема з порушенням мовлення й ковтання;</li>
+        <li>постраждалих після ДТП — з іммобілізацією й вакуумним матрацом;</li>
+        <li>пацієнтів після операцій, коли потрібен щадний режим перевезення;</li>
+        <li>між лікарнями, на обстеження й процедури та назад;</li>
+        <li>додому після лікування — з підйомом на поверх і перекладанням у ліжко.</li>
+      </ul>
+      <p>Про цей напрям ми написали окремо: <a href="https://medical-car.com/perevezennya-lezhachih-hvorih-lviv/">перевезення лежачих хворих у Львові</a>, з описом автомобілів, умов і тарифів. Міжміські та міжнародні маршрути описані на сторінках <a href="https://medical-car.com/perevezennya-hvorih-po-ukrayini/">перевезення по Україні</a> та <a href="https://medical-car.com/perevezennya-hvorih-evropa/">перевезення хворих у Європу</a>.</p>
+
+      <h3>Чергування швидкої допомоги</h3>
+      <p>Бригада з реанімобілем працює на місці події весь час її проведення. Замовляють чергування здебільшого заради дозволу на захід. Користь від нього інша. При масовому скупченні людей травми, непритомності й гіпертонічні кризи трапляються регулярно, і все вирішує те, чи є поруч хтось із обладнанням. Бригада на майданчику починає допомогу за секунди, а не за пів години.</p>
+      <ul>
+        <li>спортивні заходи — забіги, змагання, турніри, марафони;</li>
+        <li>концерти й фестивалі;</li>
+        <li>корпоративи та тімбілдинги;</li>
+        <li>приватні події — весілля, ювілеї, родинні свята;</li>
+        <li>масові заходи на відкритих майданчиках, ярмарки, міські свята;</li>
+        <li>зйомки, тренінги, конференції, будівельні та промислові об’єкти.</li>
+      </ul>
+      <p>Чергування узгоджується заздалегідь. Ми питаємо про кількість учасників, характер заходу, майданчик і тривалість, і вже з цього визначаємо склад бригади. Замовляти краще за кілька днів — на вихідні та святкові дати бригади розписані наперед.</p>
+
+      <h3>Медичний супровід</h3>
+      <p>Львів — найближче до західного кордону велике місто, тому медичні маршрути до Європи часто починаються саме звідси. Ми супроводжуємо пацієнтів там, де сама дорога стає ризиком:</p>
+      <ul>
+        <li><b>міжміські поїздки</b> — до клініки в іншому місті України, на реабілітацію, на консиліум;</li>
+        <li><b>міжнародні перевезення</b> — до клінік Польщі, Німеччини, Австрії, Чехії, а також повернення українських пацієнтів із-за кордону додому;</li>
+        <li><b>супровід до літака</b> — доставка в аеропорт Львова, проходження формальностей, передача пацієнта в салон;</li>
+        <li><b>медичний супровід під час перельотів</b> — лікар або парамедик летить разом із пацієнтом, із запасом медикаментів і портативним обладнанням на борту.</li>
+      </ul>
+      <p>Маршрут, склад бригади, обладнання й документи узгоджуються заздалегідь. Для перетину кордону готується пакет медичних документів; що саме знадобиться у вашому випадку, ми підкажемо під час узгодження.</p>
+
+      <div class="shot">
+        <b>ФОТО: салон реанімобіля зсередини</b>
+        <span>Видно ноші, монітор, кисневе обладнання. Горизонтальне, від 1200 px завширшки.<br>Тільки власне фото — стокове на медичній сторінці впізнається одразу й працює проти довіри.</span>
+      </div>
+
+      <h2>Переваги Medical Car</h2>
+      <p>Різницю між службами видно за двома речами. Що стоїть у машині і хто в ній їде. Ось чим оснащені наші реанімобілі. Комплектація однакова в кожному автомобілі, а не «залежить від того, яка машина вільна».</p>
+      <div class="tbl-scroll">
+        <table>
+          <thead><tr><th scope="col">Обладнання</th><th scope="col">Для чого воно</th></tr></thead>
+          <tbody>
+            <tr><td>Дефібрилятор</td><td>Відновлення серцевого ритму при життєзагрозливих порушеннях</td></tr>
+            <tr><td>Апарат ШВЛ</td><td>Штучна вентиляція легень, коли пацієнт не дихає самостійно</td></tr>
+            <tr><td>Монітор пацієнта</td><td>Постійний контроль тиску, пульсу, сатурації та ЕКГ, зокрема в дорозі</td></tr>
+            <tr><td>Киснева підтримка</td><td>Задишка, набряк легень, киснезалежні пацієнти</td></tr>
+            <tr><td>Інфузійна терапія</td><td>Точне введення розчинів і препаратів навіть під час руху</td></tr>
+            <tr><td>Ноші та вакуумний матрац</td><td>Безпечне перенесення лежачого пацієнта, фіксація при травмах хребта й таза</td></tr>
+            <tr><td>Крісло для транспортування</td><td>Спуск вузькими сходами старого фонду та будинків без ліфта</td></tr>
+            <tr><td>Засоби іммобілізації</td><td>Шини й комірці для фіксації кінцівок і шийного відділу</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Обладнання можна купити. Значно складніше зробити так, щоб машина з ним виїхала о третій ночі в Брюховичі й довезла пацієнта туди, куди потрібно. Решта переваг саме про це.</p>
+      <ul class="perks">
+        <li><b>Робота 24/7</b>Швидка допомога цілодобово, 365 днів на рік. Уночі, у вихідні та у свята на лінії стільки ж бригад, скільки в будній день.</li>
+        <li><b>Автомобілі класу С та реанімобілі</b>Машини під різні завдання: від планового перевезення до реанімаційного виклику. <a href="https://medical-car.com/gallery/">Фото автопарку</a>.</li>
+        <li><b>Професійні лікарі</b>Лікарі невідкладних станів і анестезіологи-реаніматологи з практикою на державній швидкій і в стаціонарах.</li>
+        <li><b>Парамедики</b>Підготовлений персонал, який уміє працювати руками: інтубація, іммобілізація, зупинка кровотечі, безпечне перенесення пацієнта.</li>
+        <li><b>Швидкий виїзд</b>Бригада вирушає одразу після дзвінка; орієнтовний час подачі диспетчер називає під час розмови, а не «десь за годину».</li>
+        <li><b>Досвід міжнародних перевезень</b>Маршрути до клінік Європи й повернення пацієнтів додому — не разові випадки, а регулярна практика.</li>
+        <li><b>Офіційна компанія</b>Ліцензія, договір, документи про надані послуги. Для організацій — безготівковий розрахунок.</li>
+        <li><b>Чесні ціни</b>Вартість озвучується до виїзду. Після виклику сума не змінюється заднім числом.</li>
+      </ul>
+
+      <h2>Як проходить виклик</h2>
+      <p>П’ять кроків від вашого дзвінка до моменту, коли пацієнт уже під наглядом лікаря.</p>
+      <ol>
+        <li><b>Дзвінок.</b> Назвіть вік пацієнта, що саме відбувається, точну адресу з під’їздом і поверхом. Одразу попередьте, якщо не працює ліфт, потрібен код домофону або в’їзд у двір закритий шлагбаумом, — це реально економить хвилини.</li>
+        <li><b>Консультація диспетчера.</b> Поки бригада збирається, вам підкажуть, що робити просто зараз: як покласти людину, чи можна давати воду й ліки, що приготувати до приїзду. За потреби диспетчер з’єднує з лікарем.</li>
+        <li><b>Виїзд бригади.</b> На адресу вирушає найближча вільна бригада відповідного складу. Час подачі ви знаєте вже під час дзвінка.</li>
+        <li><b>Надання медичної допомоги.</b> Огляд, вимірювання показників, ЕКГ за показаннями, знеболення, зниження тиску, ін’єкція чи крапельниця — за станом пацієнта. Родина отримує пояснення простими словами, без латини.</li>
+        <li><b>Госпіталізація або транспортування за необхідності.</b> Якщо стан вимагає стаціонару, ми узгоджуємо клініку, попереджаємо приймальне відділення й доставляємо пацієнта реанімобілем із медичним супроводом.</li>
+      </ol>
+
+      <h2>Коли потрібно викликати приватну швидку</h2>
+      <p>Перелік станів, за яких зволікати не можна. Якщо бачите щось із цього — телефонуйте, не чекаючи «може, минеться».</p>
+      <ul>
+        <li><b>біль у грудях</b> — тиснучий, пекучий, віддає в руку, щелепу чи спину; особливо разом із холодним потом і страхом;</li>
+        <li><b>утруднене дихання</b> — задишка в спокої, відчуття нестачі повітря, свист при вдиху;</li>
+        <li><b>утрата свідомості</b> — навіть короткочасна і навіть якщо людина вже «в нормі»;</li>
+        <li><b>судоми</b> — уперше в житті, повторні або такі, що не припиняються;</li>
+        <li><b>інсульт</b> — перекошене обличчя, слабкість у руці, порушення мовлення; тут рахунок іде на хвилини;</li>
+        <li><b>інфаркт</b> — біль за грудиною понад 15–20 хвилин, який не знімається нітрогліцерином;</li>
+        <li><b>сильна кровотеча</b> — зовнішня, що не зупиняється, або ознаки внутрішньої: блідість, холодний піт, падіння тиску;</li>
+        <li><b>травми</b> — падіння з висоти, удар головою, втрата чутливості в кінцівках;</li>
+        <li><b>переломи</b> — деформація, неприродне положення кінцівки, неможливість спертися;</li>
+        <li><b>ДТП</b> — навіть якщо потерпілий тримається на ногах: частина ушкоджень проявляється за години;</li>
+        <li><b>отруєння</b> — харчове, алкогольне, медикаментозне, чадним газом, хімією;</li>
+        <li><b>висока температура</b> — понад 39 °C, що не збивається, з блюванням, висипом або сплутаною свідомістю;</li>
+        <li><b>різке підвищення тиску</b> — гіпертонічний криз із головним болем, нудотою, порушенням зору.</li>
+      </ul>
+      <p>Виклик швидкої не потребує від вас діагнозу. Не можете оцінити, наскільки все серйозно? Це нормально. Без медичної освіти таке рішення й не мало б лежати на вас. Зателефонуйте, диспетчер поставить кілька уточнювальних запитань і за потреби з’єднає з лікарем.</p>
+
+      <div class="shot">
+        <b>ФОТО: бригада за роботою</b>
+        <span>Лікар і парамедики біля машини або на виїзді, у формі з логотипом. Обличчя — за письмовою згодою працівників.<br>Пацієнтів у кадрі бути не повинно.</span>
+      </div>
+
+      <h2>Чому обирають Medical Car</h2>
+      <p>Попередній блок був про техніку. Цей — про людей і про те, як влаштована робота навколо них.</p>
+      <ul class="perks">
+        <li><b>Досвід роботи</b>Служба працює не перший рік і на цих маршрутах орієнтується без карти: від старого фонду в центрі Львова до сіл області й пунктів пропуску на кордоні.</li>
+        <li><b>Професійний персонал</b>Люди, які щодня працюють із гострими станами, а не «водій із аптечкою». Це видно з перших хвилин на виклику.</li>
+        <li><b>Сучасне обладнання</b>Дефібрилятор, ШВЛ, монітор, кисень, інфузомат — у кожній машині, а не в одній «показовій».</li>
+        <li><b>Швидкість</b>Виїзд одразу після дзвінка, чесний час подачі й попередження, якщо всі бригади зайняті.</li>
+        <li><b>Безпека</b>Протоколи надання допомоги, правильна фіксація пацієнта, контроль показників у дорозі. Транспортування теж медична процедура.</li>
+        <li><b>Комфорт</b>Допомога вдома, у звичній обстановці, без черг і коридорів. Родичі поруч і в курсі того, що відбувається.</li>
+        <li><b>Міжнародний рівень сервісу</b>Досвід перевезень до європейських клінік і супроводу під час перельотів, з відповідними стандартами документів та обладнання.</li>
+        <li><b>Прозорість</b>Ціна до виїзду, договір, документи про надані послуги. Ніяких «уточнимо на місці».</li>
+      </ul>
+
+      <h2 id="faq">Поширені запитання</h2>
+
+      <details class="faq" open>
+        <summary>Скільки коштує виклик приватної швидкої у Львові?</summary>
+        <div class="a">
+          <p>Вартість складається з чотирьох речей: склад бригади (фельдшерська, лікарська, реанімаційна), відстань, обсяг допомоги на місці (препарати, крапельниці, процедури) і потреба піднімати чи спускати пацієнта сходами. Орієнтири такі:</p>
+          <div class="tbl-scroll price">
+            <table>
+              <thead><tr><th scope="col">Послуга</th><th scope="col">Вартість, від</th></tr></thead>
+              <tbody>
+                <tr><td>Виклик бригади по Львову</td><td class="sum"><span class="fill">____</span> грн</td></tr>
+                <tr><td>Виїзд лікаря додому</td><td class="sum"><span class="fill">____</span> грн</td></tr>
+                <tr><td>Виїзд медичної сестри (ін’єкція, крапельниця, перев’язка)</td><td class="sum"><span class="fill">____</span> грн</td></tr>
+                <tr><td>Виїзд за межі міста</td><td class="sum"><span class="fill">____</span> грн/км</td></tr>
+                <tr><td>Госпіталізація з медичним супроводом</td><td class="sum"><span class="fill">____</span> грн</td></tr>
+                <tr><td>Чергування бригади на заході (година)</td><td class="sum"><span class="fill">____</span> грн</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Підсумкову суму ви чуєте ще в розмові з диспетчером, до того як машина рушила. Тарифи на транспортування опубліковані в <a href="https://medical-car.com/price/">прайсі</a>.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>Як швидко приїде бригада?</summary>
+        <div class="a"><p>У межах Львова зазвичай 15–30 хвилин, у передмісті та області довше, залежно від відстані. Орієнтир диспетчер називає одразу, враховуючи район і ситуацію на дорогах: виїзд на Сихів у ранковий час і виїзд туди ж уночі — це різні цифри. Якщо в цю хвилину вільних бригад немає, вам скажуть про це прямо, а не триматимуть на лінії надією.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Чи працюєте вночі?</summary>
+        <div class="a"><p>Так, цілодобово. Уночі на лінії чергують бригади так само, як удень, і нічні виклики становлять помітну частину роботи. Поліклініки зачинені, сімейний лікар недоступний, а рішення треба ухвалювати негайно.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Чи можна викликати швидку за місто?</summary>
+        <div class="a"><p>Так. Ми виїжджаємо в Львівську область: Винники, Брюховичі, Сокільники, Зимну Воду, Дубляни, Пустомити, Городок, Жовкву, Новояворівськ і далі — Стрий, Дрогобич, Самбір, Червоноград. Час подачі більший, ніж у місті, а вартість залежить від кілометражу; обидві цифри вам назвуть під час дзвінка.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Чи перевозите лежачих пацієнтів?</summary>
+        <div class="a"><p>Так, це один з основних напрямів служби. Ноші, вакуумний матрац, крісло для спуску сходами, киснева підтримка й медичний супровід у дорозі. Перевозимо по місту, між містами України та за кордон. Деталі — на сторінці <a href="https://medical-car.com/perevezennya-lezhachih-hvorih-lviv/">перевезення лежачих хворих у Львові</a>.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Чи можна оплатити карткою?</summary>
+        <div class="a"><p>Так — карткою, готівкою або переказом. Організації, які замовляють чергування бригади чи обслуговування працівників, працюють з нами за договором із безготівковим розрахунком і закривальними документами.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Чи працюєте у святкові дні?</summary>
+        <div class="a"><p>Так. Різдво, Великдень, новорічні свята — бригади на лінії. Саме у свята навантаження на державну службу найбільше, а поліклініки зачинені, тому виклики до нас у ці дні цілком звичні.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Чи перевозите дітей?</summary>
+        <div class="a"><p>Так. Дитину транспортуємо у супроводі одного з батьків або законного представника. Дозування препаратів розраховується за віком і вагою, використовуються відповідні засоби фіксації. Про вік дитини попередьте диспетчера одразу — від цього залежить склад бригади й оснащення.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Чи можна викликати лікаря додому?</summary>
+        <div class="a"><p>Так, виїзд лікаря додому — окрема послуга. Вона підходить там, де вистачить огляду, призначень і нормальної розмови про стан здоров’я: для літніх батьків, для лежачих пацієнтів, для повторного огляду після виписки зі стаціонару.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Чи можна замовити медичний супровід?</summary>
+        <div class="a"><p>Так. Супровід буває різний: на обстеження в межах міста, у міжміській поїздці, до аеропорту, під час перельоту або в дорозі до європейської клініки. Деталі узгоджуються наперед: хто їде, з яким обладнанням і за яким маршрутом. Для поїздок за кордон закладайте кілька днів на підготовку документів.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Чим приватна швидка відрізняється від виклику 103?</summary>
+        <div class="a"><p>103 — екстрена служба. Вона їде на життєзагрозливі стани, безкоштовно й за жорсткими критеріями. Приватна швидка працює ширше. Виїжджає на стани, які не вважаються екстреними, везе в обрану вами клініку, перевозить лежачих пацієнтів, чергує на заходах, супроводжує в поїздках. При підозрі на інфаркт, інсульт чи зупинку серця телефонуйте на 103 у першу чергу — і паралельно нам.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Що казати диспетчеру, щоб не втрачати час?</summary>
+        <div class="a"><p>Чотири речі: вік пацієнта, що з ним відбувається зараз, точна адреса з під’їздом і поверхом, ваш номер телефону. Далі корисні деталі: хронічні хвороби, алергія, які ліки людина вже прийняла сьогодні, чи працює ліфт, чи потрібен код домофону. Не намагайтеся ставити діагноз — просто опишіть, що бачите.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Чи потрібні якісь документи?</summary>
+        <div class="a"><p>Щоб викликати бригаду додому, не потрібно нічого. Документи знадобляться вже на етапі госпіталізації — паспорт пацієнта, а також виписки, результати обстежень і список ліків, якщо вони є вдома. Найзручніше, коли хтось із рідних складає їх в окрему теку, поки машина ще в дорозі. На практиці саме пошук паперів затримує від’їзд більше, ніж збори самого пацієнта.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Чи можете госпіталізувати у конкретну лікарню?</summary>
+        <div class="a"><p>Так, якщо заклад відповідає профілю захворювання й має місце. Ми зв’язуємося з клінікою заздалегідь і узгоджуємо прийом, тому пацієнт не чекає в загальній черзі приймального відділення. Працюємо і з державними лікарнями Львова, і з приватними клініками.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Як замовити чергування бригади на захід?</summary>
+        <div class="a"><p>Зателефонуйте й опишіть подію: формат, майданчик, кількість учасників, дату й тривалість. Ми порахуємо потрібний склад бригади й надамо договір із документами для організатора. Замовляти краще за кілька днів, а на вихідні й святкові дати — за тиждень: бригади розписані наперед.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Чи можна викликати швидку не для себе?</summary>
+        <div class="a"><p>Так — для родича, сусіда, працівника, гостя, перехожого. Диспетчеру важливо знати, що ви бачите на місці, і мати точну адресу та контактний номер того, хто зустріне бригаду. Якщо ви поруч із людиною без свідомості, залишайтеся на лінії: вам підкажуть, що робити до приїзду.</p></div>
+      </details>
+      <details class="faq">
+        <summary>Чи ставите крапельниці вдома без огляду лікаря?</summary>
+        <div class="a"><p>Ні. Інфузійна терапія проводиться або за призначенням вашого лікаря, або після огляду нашим, з вимірюванням показників і з’ясуванням хронічних хвороб та алергій. Ставити крапельницю «щоб полегшало», не розуміючи стану, ми не будемо. Непомічена аритмія або ниркова недостатність під інфузією дають ускладнення замість полегшення.</p></div>
+      </details>
+
+      <h2>Що кажуть пацієнти</h2>
+      <p>Як це виглядає з боку пацієнта, найкраще видно з розповідей тих, до кого бригада вже приїжджала. <a href="https://medical-car.com/vidguki/">Відгуки пацієнтів зібрані на окремій сторінці</a>.</p>
+      <div class="reviews">
+        <div class="rev"><span class="ph">Місце для відгуку 1</span>Сюди підставити реальний відгук зі сторінки /vidguki/ — 2–3 речення, ім’я, район Львова, послуга.</div>
+        <div class="rev"><span class="ph">Місце для відгуку 2</span>Бажано з різних послуг: виклик додому, транспортування, чергування на заході.</div>
+        <div class="rev"><span class="ph">Місце для відгуку 3</span>Вигадувати відгуки не можна — беремо лише справжні, з дозволу авторів.</div>
+      </div>
+
+      <section class="leadform" id="zayavka">
+        <h2>Залишити заявку на виклик</h2>
+        <p>Якщо телефонувати незручно — залиште номер, і диспетчер передзвонить. У робочому режимі форма приймає заявки цілодобово.</p>
+        <form onsubmit="return false">
+          <div class="row">
+            <input type="text" name="name" placeholder="Ваше ім’я" aria-label="Ваше ім’я" autocomplete="name">
+            <input type="tel" name="phone" placeholder="Телефон" aria-label="Телефон" autocomplete="tel">
+            <button class="btn btn-primary" type="submit">Надіслати</button>
+          </div>
+          <p class="hint">Демо-макет: форма не надсилає дані. Під час впровадження заявки мають іти на пошту диспетчерської та в CRM, а поле «Телефон» — бути обов’язковим.</p>
+        </form>
+      </section>
+
+      <section class="cta-final">
+        <h2>Викличте приватну швидку допомогу у Львові вже зараз</h2>
+        <p>Medical Car — сучасна приватна служба швидкої медичної допомоги у Львові. Ми працюємо цілодобово, швидко виїжджаємо по місту й області, надаємо професійну медичну допомогу на місці, госпіталізуємо, здійснюємо медичне транспортування та повний медичний супровід пацієнтів — по Україні та за кордон.</p>
+        <p>Зателефонуйте прямо зараз — бригада готова до виїзду. Або залишіть заявку, і диспетчер передзвонить за хвилину.</p>
+        <a class="phone" href="tel:+380988870303">+38 (098) 887 03 03</a>
+        <div class="btns">
+          <a class="btn btn-primary" href="tel:+380988870303">Викликати швидку</a>
+          <a class="btn btn-ghost" href="#zayavka">Залишити заявку</a>
+        </div>
+      </section>
+
+      <div class="byline">
+        <span><b>Матеріал перевірив:</b> <span class="fill">ПІБ лікаря</span>, <span class="fill">посада, спеціальність</span></span>
+        <span><b>Оновлено:</b> серпень 2026</span>
+      </div>
+
+    </article>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Medical Car</h4>
+        <a class="fphone" href="tel:+380988870303">+38 (098) 887 03 03</a>
+        <p style="margin:0 0 12px"><a href="mailto:ambulance@medical-car.com">ambulance@medical-car.com</a></p>
+        <p style="margin:0"><a href="#">Viber</a> · <a href="#">Telegram</a> · <a href="#">WhatsApp</a></p>
+      </div>
+      <div>
+        <h4>Послуги</h4>
+        <ul>
+          <li><a href="https://medical-car.com/perevezennya-lezhachih-hvorih-lviv/">Перевезення лежачих хворих Львів</a></li>
+          <li><a href="https://medical-car.com/perevezennya-hvorih-evropa/">Перевезення хворих у Європу</a></li>
+          <li><a href="https://medical-car.com/perevezennya-hvorih-po-ukrayini/">Перевезення по Україні</a></li>
+          <li><a href="https://medical-car.com/perevezennya-tyazhkohvorih/">Перевезення тяжкохворих</a></li>
+          <li><a href="https://medical-car.com/pidjom-na-poverh/">Підйом на поверх</a></li>
+          <li><a href="https://medical-car.com/perevezennya-kisnezalezhnih-paciyentiv/">Перевезення киснезалежних пацієнтів</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Мапа сайту</h4>
+        <ul>
+          <li><a href="https://medical-car.com/price/">Прайс</a></li>
+          <li><a href="https://medical-car.com/gallery/">Наші автомобілі</a></li>
+          <li><a href="https://medical-car.com/category/statti/">Блог</a></li>
+          <li><a href="https://medical-car.com/vidguki/">Відгуки</a></li>
+          <li><a href="https://medical-car.com/dokumenty/">Публічний договір</a></li>
+          <li><a href="https://medical-car.com/liczenziya/">Ліцензія</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 Medical Car · Демонстраційний макет сторінки, підготовлений для узгодження тексту.</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-primary" href="tel:+380988870303">Викликати швидку</a>
+  <a class="btn btn-ghost" href="#zayavka">Заявка</a>
+</div>
+
+</body>
+</html>

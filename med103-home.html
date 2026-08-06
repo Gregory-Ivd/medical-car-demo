@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Перевезення лежачих хворих по Україні та за кордон — Med103</title>
+<meta name="description" content="Медичні перевезення лежачих і тяжкохворих пацієнтів: по місту від 1200 грн, між містами України від 25 грн/км, за кордон від 30 грн/км. Реанімобілі, лікарі та фельдшери, робота цілодобово. Понад 5000 перевезень з 2016 року.">
+<link rel="canonical" href="https://med103.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Перевезення лежачих хворих по Україні та за кордон — Med103">
+<meta property="og:description" content="Реанімобілі з медичною бригадою. По місту від 1200 грн, між містами від 25 грн/км, за кордон від 30 грн/км. Цілодобово.">
+<meta property="og:url" content="https://med103.com/">
+<meta property="og:locale" content="uk_UA">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":["MedicalBusiness","EmergencyService"],
+      "@id":"https://med103.com/#organization",
+      "name":"Med103",
+      "alternateName":"Мед103",
+      "description":"Служба медичних перевезень: транспортування лежачих і тяжкохворих пацієнтів по містах України, між містами та за кордон реанімобілями з медичною бригадою.",
+      "url":"https://med103.com/",
+      "telephone":"+380738870303",
+      "email":"ambulance.med103@gmail.com",
+      "foundingDate":"2016",
+      "openingHoursSpecification":{
+        "@type":"OpeningHoursSpecification",
+        "dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens":"00:00","closes":"23:59"
+      },
+      "areaServed":[
+        {"@type":"Country","name":"Україна"},
+        {"@type":"Place","name":"Європа"},
+        {"@type":"City","name":"Київ"},
+        {"@type":"City","name":"Львів"},
+        {"@type":"City","name":"Одеса"},
+        {"@type":"City","name":"Харків"},
+        {"@type":"City","name":"Дніпро"}
+      ],
+      "hasCredential":{
+        "@type":"EducationalOccupationalCredential",
+        "credentialCategory":"Ліцензія з медичної практики: невідкладна медична допомога"
+      }
+    },
+    {
+      "@type":"Service",
+      "@id":"https://med103.com/#service-abroad",
+      "name":"Перевезення хворих за кордон",
+      "serviceType":"Міжнародне медичне транспортування",
+      "provider":{"@id":"https://med103.com/#organization"},
+      "areaServed":{"@type":"Place","name":"Європа"},
+      "offers":{"@type":"Offer","priceCurrency":"UAH","price":"30","description":"від 30 грн за кілометр"}
+    },
+    {
+      "@type":"Service",
+      "@id":"https://med103.com/#service-city",
+      "name":"Перевезення лежачого хворого по місту",
+      "provider":{"@id":"https://med103.com/#organization"},
+      "areaServed":{"@type":"Country","name":"Україна"},
+      "offers":{"@type":"Offer","priceCurrency":"UAH","price":"1200","description":"від 1200 грн у межах міста"}
+    },
+    {
+      "@type":"Service",
+      "@id":"https://med103.com/#service-intercity",
+      "name":"Перевезення хворих між містами України",
+      "provider":{"@id":"https://med103.com/#organization"},
+      "areaServed":{"@type":"Country","name":"Україна"},
+      "offers":{"@type":"Offer","priceCurrency":"UAH","price":"25","description":"від 25 грн за кілометр"}
+    },
+    {
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Головна","item":"https://med103.com/"}
+      ]
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://med103.com/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"Скільки коштує перевезення лежачого хворого?","acceptedAnswer":{"@type":"Answer","text":"У межах міста 1200–1500 грн. За місто: подача автомобіля 1000 грн плюс 25 грн за кілометр із розрахунком у дві сторони. За кордон від 30 грн за кілометр. Підйом або спуск сходами рахується окремо за кожен поверх і залежить від ваги пацієнта: до 100 кг — 100 грн, 100–120 кг — 150 грн, понад 120 кг — 300 грн."}},
+        {"@type":"Question","name":"Як швидко подадуть автомобіль?","acceptedAnswer":{"@type":"Answer","text":"По місту протягом 30 хвилин. Для закордонного перевезення автомобіль виїжджає протягом 2 годин після узгодження маршруту й документів."}},
+        {"@type":"Question","name":"Чи можна перевезти пацієнта, якому лікарі заборонили літак?","acceptedAnswer":{"@type":"Answer","text":"Саме для таких випадків і потрібне наземне медичне транспортування. Реанімобіль їде без обмежень щодо тиску в салоні, кисневого обладнання й положення тіла пацієнта, а бригада залишається поруч усю дорогу."}},
+        {"@type":"Question","name":"Чи возите пацієнтів із Великої Британії?","acceptedAnswer":{"@type":"Answer","text":"Так. Для в’їзду до Великої Британії бригаді потрібні візи, і в нашої бригади вони є. Це рідкість серед служб медичного транспортування, тому маршрути з Британії ми виконуємо, коли інші відмовляють."}},
+        {"@type":"Question","name":"Чи є обмеження за вагою пацієнта?","acceptedAnswer":{"@type":"Answer","text":"Ми виконували перевезення пацієнтів вагою понад 170 кг. Для цього потрібне спеціальне медичне ліжко і збільшена бригада, тому вагу пацієнта треба назвати диспетчеру одразу — від неї залежить і автомобіль, і кількість людей."}},
+        {"@type":"Question","name":"Чи буде в дорозі кисень?","acceptedAnswer":{"@type":"Answer","text":"Так, киснева підтримка є в кожному автомобілі. У межах міста вона коштує 100–250 грн, за містом — 250 грн за балон на 10 літрів. Кількість балонів на далекий маршрут розраховується заздалегідь."}},
+        {"@type":"Question","name":"Хто супроводжує пацієнта?","acceptedAnswer":{"@type":"Answer","text":"Залежно від стану — лікар невідкладних станів, реаніматолог або фельдшер, разом із водієм, який має досвід перевезення лежачих пацієнтів. Склад бригади визначається після розмови про стан пацієнта."}},
+        {"@type":"Question","name":"Скільки супроводжуючих може поїхати з пацієнтом?","acceptedAnswer":{"@type":"Answer","text":"Залежно від автомобіля — від двох до трьох осіб разом із багажем. Реанімобіль категорії C вміщає бригаду, пацієнта, трьох супроводжуючих і речі."}},
+        {"@type":"Question","name":"Чи піднімете пацієнта на поверх без ліфта?","acceptedAnswer":{"@type":"Answer","text":"Так. Ми піднімали пацієнтів на одинадцятий поверх у будинках, де ліфт не вміщає ноші. Для цього використовується складне крісло-каталка і м’які безкаркасні ноші. Про поверх і ліфт попереджайте одразу."}},
+        {"@type":"Question","name":"Які документи потрібні для перевезення за кордон?","acceptedAnswer":{"@type":"Answer","text":"Паспорт пацієнта, медична виписка з діагнозом і призначеннями, за наявності — направлення до клініки, куди їде пацієнт. Перелік залежить від країни, і диспетчер називає його під час узгодження маршруту."}},
+        {"@type":"Question","name":"Чи працюєте вночі та у свята?","acceptedAnswer":{"@type":"Answer","text":"Служба працює цілодобово, без вихідних і святкових днів. Диспетчер на лінії о будь-якій годині."}},
+        {"@type":"Question","name":"Чи можна оплатити безготівково?","acceptedAnswer":{"@type":"Answer","text":"Так, для організацій і закладів працюємо за договором із безготівковим розрахунком. Для приватних замовників доступні готівка, картка і переказ."}},
+        {"@type":"Question","name":"Що робити, поки автомобіль у дорозі?","acceptedAnswer":{"@type":"Answer","text":"Зібрати документи та ліки пацієнта, звільнити прохід від дверей квартири до під’їзду, підготувати відомості про алергії та останні призначення, а також попередити диспетчера про ліфт, домофон і шлагбаум."}},
+        {"@type":"Question","name":"Чи перевозите пацієнтів із психічними розладами?","acceptedAnswer":{"@type":"Answer","text":"Так, для таких перевезень виїжджає бригада, підготовлена саме до цих станів. Про діагноз і поведінку пацієнта треба сказати диспетчеру заздалегідь — від цього залежить склад бригади і маршрут."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --navy:#16336f;
+  --blue:#1d47a1;
+  --blue-soft:#eaf0fb;
+  --red:#e0121f;
+  --red-dark:#b70e19;
+  --ink:#1f2733;
+  --ink-soft:#4c5663;
+  --line:#e2e7ee;
+  --bg:#f5f7fa;
+  --white:#fff;
+  --font:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:72px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--white);
+     font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px;border-radius:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--s5)}
+
+.demo{background:#232830;color:#fff;font-size:13px;text-align:center;padding:7px var(--s4)}
+.demo b{color:#ffd166}
+
+/* --- шапка --- */
+.utility{border-bottom:1px solid var(--line);font-size:14.5px;background:var(--white)}
+.utility .wrap{display:flex;align-items:center;gap:var(--s5);min-height:66px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:24px;color:var(--navy);letter-spacing:-.02em}
+.brand .mark{width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;display:flex;
+  align-items:center;justify-content:center;font-size:19px;flex:0 0 auto}
+.brand small{display:block;font-size:11px;font-weight:600;color:var(--ink-soft);letter-spacing:.04em;text-transform:uppercase}
+.util-r{margin-left:auto;display:flex;align-items:center;gap:var(--s5);flex-wrap:wrap}
+.clock{color:var(--red);font-weight:700;font-size:14px;letter-spacing:.04em}
+.phones{display:flex;gap:var(--s5);flex-wrap:wrap}
+.phones a{font-weight:800;font-size:17px;color:var(--navy);white-space:nowrap}
+.phones span{display:block;font-size:11.5px;font-weight:600;color:var(--ink-soft);letter-spacing:.03em}
+.lang a{padding:3px 8px;border-radius:3px;font-size:13.5px;color:var(--ink-soft)}
+.lang a[aria-current]{background:var(--blue-soft);color:var(--blue);font-weight:700}
+
+nav.main{background:var(--navy);border-bottom:4px solid var(--red)}
+nav.main .wrap{display:flex;gap:2px;flex-wrap:wrap}
+nav.main a{color:#dbe4f5;font-size:14.5px;font-weight:600;padding:15px 16px;text-transform:uppercase;letter-spacing:.02em}
+nav.main a:hover{background:rgba(255,255,255,.1);color:#fff;text-decoration:none}
+nav.main a[aria-current]{background:var(--blue);color:#fff}
+
+/* --- герой --- */
+.hero{background:linear-gradient(180deg,#fff 0%,var(--bg) 100%);padding:var(--s7) 0 var(--s6);border-bottom:1px solid var(--line)}
+h1{font-size:37px;line-height:1.16;letter-spacing:-.022em;margin:0 0 var(--s4);font-weight:800;max-width:19ch}
+.hero .sub{font-size:19px;color:var(--ink-soft);margin:0 0 var(--s6);max-width:60ch}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:var(--s7);align-items:start}
+.hero-media{background:#dbe4f2;border:1px dashed #a9bcd8;border-radius:12px;aspect-ratio:4/3;
+  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;
+  color:#6a7f9c;text-align:center;padding:var(--s5);font-size:14px;line-height:1.5}
+.hero-media b{color:#3d5a85;font-size:15px}
+.hero-media span{color:#6a7f9c}
+
+/* --- маршрутизатор --- */
+.routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4);margin:var(--s6) 0 0}
+.route{border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:10px;background:#fff;
+  padding:var(--s5);display:flex;flex-direction:column;gap:10px;
+  transition:box-shadow .18s ease-out,transform .12s ease-out}
+.route:hover{box-shadow:0 6px 22px rgba(22,51,111,.12);transform:translateY(-2px)}
+.route h2{font-size:19px;margin:0;line-height:1.28;font-weight:800;color:var(--navy)}
+.route .price{font-size:25px;font-weight:800;color:var(--red);line-height:1.1}
+.route .price em{font-style:normal;font-size:14px;color:var(--ink-soft);font-weight:600;display:block;margin-top:2px}
+.route .when{font-size:14.5px;color:var(--ink-soft);border-top:1px solid var(--line);padding-top:10px;margin-top:auto}
+.route .go{font-weight:700;font-size:15px;color:var(--blue)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);padding:15px 30px;border-radius:6px;
+  font-weight:700;font-size:16px;border:2px solid transparent;cursor:pointer;font-family:inherit;
+  transition:background .18s ease-out,color .18s ease-out,transform .12s ease-out}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:var(--red);color:#fff}
+.btn-primary:hover{background:var(--red-dark)}
+.btn-ghost{background:#fff;color:var(--navy);border-color:var(--navy)}
+.btn-ghost:hover{background:var(--navy);color:#fff}
+.btns{display:flex;gap:var(--s3);flex-wrap:wrap}
+
+/* --- смуга довіри --- */
+.trust{background:var(--navy);color:#fff;padding:var(--s5) 0}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s5)}
+.trust b{display:block;font-size:27px;line-height:1.1;letter-spacing:-.02em}
+.trust span{font-size:14.5px;color:#b9c8e4;display:block;margin-top:4px}
+.trust a{color:#fff;text-decoration:underline}
+
+/* --- контент --- */
+main section{padding:var(--s8) 0}
+main section:nth-of-type(even){background:var(--bg)}
+.content{max-width:78ch}
+h2.sec{font-size:29px;line-height:1.22;letter-spacing:-.018em;margin:0 0 var(--s4);font-weight:800;color:var(--navy)}
+h3{font-size:20px;line-height:1.3;margin:var(--s6) 0 var(--s3);font-weight:700}
+p{margin:0 0 var(--s4)}
+ul,ol{margin:0 0 var(--s4);padding-left:22px}
+li{margin-bottom:9px}
+.lede{font-size:19px;color:var(--ink-soft);max-width:64ch}
+
+/* триаж */
+.triage{background:#fff6f7;border:1px solid #f3ccd1;border-left:5px solid var(--red);border-radius:0 10px 10px 0;padding:var(--s6)}
+.triage h2{margin-top:0}
+.triage ol{counter-reset:step;list-style:none;padding-left:0;margin:0}
+.triage li{position:relative;padding-left:44px;margin-bottom:var(--s4)}
+.triage li::before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;
+  width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;font-size:15px;
+  display:flex;align-items:center;justify-content:center}
+
+/* картки послуг */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s5)}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:var(--s5) var(--s6) var(--s6)}
+.card h3{margin-top:0}
+.card ul{padding-left:20px;font-size:15.5px;color:var(--ink-soft)}
+.card li{margin-bottom:6px}
+
+/* міста */
+.cities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4)}
+.city{background:#fff;border:1px solid var(--line);border-radius:10px;padding:var(--s4) var(--s5);
+  display:flex;align-items:center;justify-content:space-between;gap:var(--s3);font-weight:700;font-size:17px}
+.city:hover{border-color:var(--blue);text-decoration:none;box-shadow:0 3px 14px rgba(29,71,161,.1)}
+.city span{color:var(--ink-soft);font-weight:500;font-size:14px}
+
+/* кроки */
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:var(--s5) 0 0}
+ol.steps li{position:relative;padding-left:52px;margin-bottom:var(--s5)}
+ol.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:-2px;
+  width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:17px;
+  display:flex;align-items:center;justify-content:center}
+ol.steps b{display:block;margin-bottom:2px}
+
+/* таблиці */
+.tbl{overflow-x:auto;margin:var(--s5) 0;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:16px;background:#fff}
+th,td{text-align:left;padding:13px var(--s4);border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--navy);color:#fff;font-weight:700;border-bottom:none}
+tbody tr:nth-child(even){background:#fafbfd}
+td.sum{font-weight:700;color:var(--navy);white-space:nowrap}
+caption{text-align:left;font-size:14.5px;color:var(--ink-soft);padding-bottom:10px}
+
+/* переваги */
+.perks{list-style:none;padding:0;margin:var(--s5) 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4)}
+.perks li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:var(--s5);margin:0}
+.perks b{display:block;color:var(--navy);margin-bottom:var(--s1)}
+
+/* відгуки */
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4);margin:var(--s5) 0 0}
+.rev{background:#fff;border:1px solid var(--line);border-radius:10px;padding:var(--s5);font-size:15.5px;line-height:1.58}
+.rev p{margin:0 0 var(--s3)}
+.rev .who{font-size:14px;color:var(--ink-soft);border-top:1px solid var(--line);padding-top:10px}
+.rev .who b{color:var(--ink);display:block}
+
+/* FAQ */
+details.faq{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;background:#fff}
+details.faq[open]{border-color:#c3d1ea}
+details.faq summary{cursor:pointer;padding:16px var(--s5);font-weight:700;font-size:17px;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:var(--s4)}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";font-size:25px;color:var(--blue);line-height:1;flex:0 0 auto}
+details.faq[open] summary::after{content:"–"}
+details.faq summary:hover{color:var(--blue)}
+details.faq .a{padding:0 var(--s5) var(--s4);color:var(--ink-soft)}
+details.faq .a p:last-child{margin:0}
+
+/* форма */
+.leadform{background:#fff;border:1px solid var(--line);border-radius:12px;padding:var(--s6)}
+.leadform .row{display:grid;grid-template-columns:1fr 1fr auto;gap:var(--s3);margin-top:var(--s4)}
+.leadform input{font:inherit;font-size:16px;padding:14px var(--s4);border:1px solid #c3ccd9;border-radius:6px;width:100%}
+.leadform input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(29,71,161,.15)}
+.leadform .hint{font-size:14px;color:var(--ink-soft);margin:var(--s3) 0 0}
+
+/* фінальний CTA */
+.cta{background:var(--navy);color:#fff;padding:var(--s8) 0}
+.cta h2{color:#fff;font-size:31px;margin:0 0 var(--s4);letter-spacing:-.02em}
+.cta p{color:#c3d0e8;max-width:66ch}
+.cta .phone{display:inline-block;margin:var(--s5) 0 var(--s4);font-size:32px;font-weight:800;color:#fff}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.cta .btn-ghost:hover{background:#fff;color:var(--navy)}
+
+.byline{border-top:1px solid var(--line);margin-top:var(--s6);padding-top:var(--s4);font-size:14.5px;color:var(--ink-soft)}
+.fill{background:#fff6d9;border:1px dashed #d9b64a;border-radius:4px;padding:1px 9px;color:#8a6d16;font-weight:700}
+
+footer.site{background:#1a1f27;color:#a4aebd;padding:var(--s7) 0 var(--s5);font-size:15px}
+footer.site .cols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:var(--s7)}
+footer.site h4{color:#fff;font-size:16px;margin:0 0 var(--s4)}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:9px}
+footer.site a{color:#a4aebd}
+footer.site a:hover{color:#fff}
+.copy{border-top:1px solid #333b47;margin-top:var(--s6);padding-top:var(--s4);font-size:13px;color:#78828f}
+
+.callbar{display:none}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .routes,.cards,.cities,.revs{grid-template-columns:1fr 1fr}
+  .trust .wrap{grid-template-columns:1fr 1fr}
+  h1{font-size:31px}
+  nav.main a{padding:12px 12px;font-size:13.5px}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+  body{font-size:16px}
+  h1{font-size:26px}
+  h2.sec{font-size:24px}
+  .routes,.cards,.cities,.revs,.perks,.trust .wrap{grid-template-columns:1fr}
+  .leadform .row{grid-template-columns:1fr}
+  footer.site .cols{grid-template-columns:1fr}
+  main section{padding:var(--s7) 0}
+  main{padding-bottom:88px}
+  .util-r{gap:var(--s4)}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;
+    border-top:1px solid var(--line);padding:10px var(--s4);gap:10px;box-shadow:0 -3px 14px rgba(0,0,0,.1)}
+  .callbar .btn{flex:1;padding:13px 8px;font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo"><b>ДЕМО-МАКЕТ.</b> Пропозиція нової головної сторінки med103.com. Це не робоча сторінка сайту.</div>
+
+<div class="utility">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Med103, головна сторінка">
+      <span class="mark" aria-hidden="true">✚</span>
+      <span>MED&nbsp;103<small>Медичні перевезення</small></span>
+    </a>
+    <div class="util-r">
+      <span class="clock">ЦІЛОДОБОВО</span>
+      <div class="phones">
+        <a href="tel:+380738870303">+38 (073) 887-03-03<span>Україна</span></a>
+        <a href="tel:+48571491330">+48 (57) 149-13-30<span>Польща</span></a>
+      </div>
+      <a class="btn btn-primary" href="#zayavka" style="padding:11px 20px;font-size:15px">Замовити дзвінок</a>
+      <div class="lang"><a href="#" aria-current="page">укр</a><a href="#">рус</a></div>
+    </div>
+  </div>
+</div>
+
+<nav class="main" aria-label="Головне меню">
+  <div class="wrap">
+    <a href="#" aria-current="page">Головна</a>
+    <a href="https://med103.com/services/">Послуги</a>
+    <a href="https://med103.com/cities/">Міста</a>
+    <a href="https://med103.com/price/">Ціни</a>
+    <a href="https://med103.com/nash-atopark/">Автопарк</a>
+    <a href="https://med103.com/reviews/">Відгуки</a>
+    <a href="https://med103.com/blog/">Блог</a>
+    <a href="https://med103.com/about/">Про нас</a>
+    <a href="https://med103.com/contacts/">Контакти</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <h1>Перевезення лежачих хворих по Україні та за кордон</h1>
+        <p class="sub">Реанімобіль із медичною бригадою приїжджає туди, куди пацієнта не можна довезти таксі й не пустять у літак. Працюємо цілодобово з 2016 року.</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="tel:+380738870303">Зателефонувати диспетчеру</a>
+          <a class="btn btn-ghost" href="#zayavka">Розрахувати вартість</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <b>ФОТО: реанімобіль Med103 із відкритими дверима</b>
+        <span>Видно ноші й обладнання салону. Горизонтальне, від 1600 px, у WebP.</span>
+      </div>
+    </div>
+
+    <div class="routes">
+      <a class="route" href="https://med103.com/services/perevezennya-hvoryh-za-kordon/">
+        <h2>За кордон і назад в Україну</h2>
+        <div class="price">від 30 грн<em>за кілометр</em></div>
+        <p style="margin:0;font-size:15.5px;color:var(--ink-soft)">Німеччина, Польща, Італія, Іспанія, Велика Британія. Забираємо пацієнта з клініки й довозимо до дверей.</p>
+        <div class="when">Виїзд протягом 2 годин після узгодження</div>
+        <span class="go">Детально про закордонні перевезення →</span>
+      </a>
+      <a class="route" href="https://med103.com/services/perevezennya-tyazhkohvoryh-z-harkova-do-kyyeva/">
+        <h2>По вашому місту</h2>
+        <div class="price">від 1200 грн<em>у межах міста</em></div>
+        <p style="margin:0;font-size:15.5px;color:var(--ink-soft)">З лікарні додому, на обстеження, у реабілітаційний центр. Із підйомом на поверх, навіть якщо ліфта немає.</p>
+        <div class="when">Подача автомобіля за 30 хвилин</div>
+        <span class="go">Детально про міські перевезення →</span>
+      </a>
+      <a class="route" href="https://med103.com/services/perevezennya-tyazhko-hvoryh/">
+        <h2>Між містами України</h2>
+        <div class="price">від 25 грн<em>за кілометр</em></div>
+        <p style="margin:0;font-size:15.5px;color:var(--ink-soft)">Переведення між лікарнями, повернення додому після лікування, дорога до профільної клініки в іншій області.</p>
+        <div class="when">Виїзд у день звернення</div>
+        <span class="go">Детально про міжміські перевезення →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap">
+    <div><b>з 2016</b><span>року на маршрутах України та Європи</span></div>
+    <div><b>5000+</b><span>виконаних перевезень пацієнтів</span></div>
+    <div><b>24/7</b><span>диспетчер на лінії без вихідних</span></div>
+    <div><b>Ліцензія</b><span>на медичну практику: невідкладна медична допомога</span></div>
+  </div>
+</div>
+
+<main>
+
+<section>
+  <div class="wrap">
+    <div class="triage">
+      <h2 class="sec">Що робити, поки автомобіль у дорозі</h2>
+      <p>Диспетчер уже прийняв виклик, бригада виїхала. Наступні пів години краще витратити на підготовку — це скорочує час завантаження пацієнта вдвічі.</p>
+      <ol>
+        <li><b>Зберіть документи в одну теку.</b> Паспорт пацієнта, медична виписка, результати останніх обстежень, список ліків із дозуванням. На практиці саме пошук паперів затримує від’їзд довше, ніж збори самого пацієнта.</li>
+        <li><b>Звільніть прохід.</b> Від ліжка до дверей квартири і далі до під’їзду. Ноші не згинаються: якщо у коридорі стоїть шафа або велосипед, бригаді доведеться носити пацієнта на руках.</li>
+        <li><b>Підготуйте відповіді на три питання.</b> Чим хворіє, на що алергія, які ліки прийняв сьогодні. Ці три речі лікар запитає першими.</li>
+        <li><b>Попередьте про під’їзд.</b> Поверх, чи працює ліфт, чи вміщає він ноші, код домофону, шлагбаум у дворі. Зателефонуйте диспетчеру, якщо не сказали цього одразу.</li>
+        <li><b>Одягніть пацієнта за погодою.</b> У салоні тепло, але від квартири до машини кілька хвилин на вулиці. Для далекої дороги візьміть змінну білизну й воду.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec">Коли викликають медичне перевезення</h2>
+    <p class="lede">Це не швидка на 103 і не таксі. Медичний транспорт потрібен тоді, коли людину фізично не можна перевезти звичайним способом, а стан не вимагає екстреної реанімації.</p>
+    <div class="cards" style="margin-top:var(--s6)">
+      <div class="card">
+        <h3>Лікарі заборонили літак</h3>
+        <p style="font-size:15.5px;color:var(--ink-soft)">Найчастіша причина закордонних викликів. Перепад тиску в салоні небезпечний після інсульту, при травмах хребта, під кисневою підтримкою. Реанімобіль таких обмежень не має.</p>
+      </div>
+      <div class="card">
+        <h3>Пацієнт лежачий</h3>
+        <p style="font-size:15.5px;color:var(--ink-soft)">Людина не сидить і не тримає рівновагу. Для дороги потрібні ноші з фіксацією, а для під’їзду — крісло-каталка або м’які безкаркасні ноші.</p>
+      </div>
+      <div class="card">
+        <h3>Потрібен нагляд у дорозі</h3>
+        <p style="font-size:15.5px;color:var(--ink-soft)">Кисень, крапельниця, контроль тиску й сатурації, катетер, стома. Усе це триває в машині так само, як тривало в палаті.</p>
+      </div>
+    </div>
+
+    <h3>Ситуації, з якими до нас телефонують найчастіше</h3>
+    <ul>
+      <li>виписка з лікарні, коли рідні не можуть самі перевезти лежачу людину додому;</li>
+      <li>переведення до профільної клініки в іншому місті або області;</li>
+      <li>повернення пацієнта в Україну з європейської лікарні після лікування чи травми;</li>
+      <li>переїзд до родичів за кордон разом із літньою людиною, яка не витримає дороги без нагляду;</li>
+      <li>доставка на обстеження — МРТ, КТ, консультацію — і назад додому того ж дня;</li>
+      <li>переїзд до пансіонату або будинку для людей похилого віку, зокрема закордонного;</li>
+      <li>госпіталізація планова, коли лікарня погоджена заздалегідь;</li>
+      <li>чергування бригади на змаганнях, концерті, зйомках чи корпоративі.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec">Міжнародні перевезення: те, чого не роблять інші</h2>
+    <p>Закордонні маршрути — окрема робота. Тут мало мати реанімобіль: потрібні документи бригади, дозволи, знання того, як влаштована передача пацієнта в європейській клініці. Три речі, через які до нас приїжджають після відмови в інших службах.</p>
+
+    <h3>Велика Британія</h3>
+    <p>Більшість українських служб не їздить на Британські острови: для в’їзду бригаді потрібні візи, а їх мало хто оформлює. У нашої бригади вони є, тому маршрути з Британії ми виконуємо тоді, коли решта відмовляє.</p>
+
+    <h3>Пацієнти з великою вагою</h3>
+    <p>Перевезення пацієнтки вагою 170 кілограмів з Кривого Рогу до Мюнхена ми виконали з медичним ліжком відповідного розміру й збільшеною бригадою. Вагу пацієнта треба назвати диспетчеру одразу — від неї залежить і автомобіль, і кількість людей, і спосіб спуску сходами.</p>
+
+    <h3>Пацієнти з психічними розладами</h3>
+    <p>Такі перевезення виконує бригада, підготовлена саме до цих станів. Ми вивозили пацієнтів з Італії та з-за кордону до Дніпра, і в кожному випадку склад бригади визначався заздалегідь, після розмови про діагноз і поведінку людини.</p>
+
+    <p>Маршрути, якими їздимо регулярно: Німеччина, Польща, Італія, Іспанія, Австрія, Чехія, Норвегія, Молдова, Туреччина, Велика Британія. <a href="https://med103.com/services/perevezennya-hvoryh-za-kordon/">Умови міжнародного перевезення</a> — на окремій сторінці.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec">Перевезення у вашому місті</h2>
+    <p class="lede">У кожному місті свої особливості: вузькі під’їзди старого фонду, лікарні без пандусів, райони, куди довго добиратися. Оберіть місто — там умови, ціни й контакти саме для нього.</p>
+    <div class="cities" style="margin-top:var(--s5)">
+      <a class="city" href="https://med103.com/cities/kyiv/">Київ <span>Перевезення хворих →</span></a>
+      <a class="city" href="https://med103.com/cities/lviv/">Львів <span>Перевезення хворих →</span></a>
+      <a class="city" href="https://med103.com/cities/odesa/">Одеса <span>Перевезення хворих →</span></a>
+      <a class="city" href="https://med103.com/cities/kharkiv/">Харків <span>Перевезення хворих →</span></a>
+      <a class="city" href="https://med103.com/cities/dnipro/">Дніпро <span>Перевезення хворих →</span></a>
+      <a class="city" href="https://med103.com/cities/">Інші міста <span>Уся карта виїздів →</span></a>
+    </div>
+    <p style="margin-top:var(--s5)">Вашого міста немає у списку? Ми виїжджаємо по всій Україні — зателефонуйте, і диспетчер порахує маршрут від найближчої вільної бригади.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec">Як замовити перевезення</h2>
+    <ol class="steps">
+      <li><b>Дзвінок або заявка.</b> Диспетчер на лінії цілодобово. Якщо телефонувати незручно, залиште номер — передзвонимо.</li>
+      <li><b>Розмова про пацієнта.</b> Стан, вага, чи сидить, чи потрібен кисень, звідки й куди їхати, поверх і ліфт. Від цих відповідей залежить автомобіль і склад бригади.</li>
+      <li><b>Точна вартість і час.</b> Ви отримуєте суму до виїзду, а не після. Для закордонних маршрутів — ще й перелік документів.</li>
+      <li><b>Виїзд бригади.</b> По місту автомобіль подають протягом 30 хвилин, для закордонної поїздки — протягом 2 годин після узгодження.</li>
+      <li><b>Перевезення й передача.</b> Бригада забирає пацієнта від ліжка і передає з рук у руки — рідним удома або медперсоналу в клініці.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec">Скільки коштує перевезення</h2>
+    <p>Ціна складається з відстані, класу автомобіля, потреби в кисні та підйому сходами. Диспетчер називає підсумкову суму під час дзвінка, до виїзду.</p>
+    <div class="tbl">
+      <table>
+        <caption>Основні позиції. Повний перелік — у <a href="https://med103.com/price/">прайс-листі</a>.</caption>
+        <thead><tr><th scope="col">Послуга</th><th scope="col">Умова</th><th scope="col">Ціна</th></tr></thead>
+        <tbody>
+          <tr><td>Транспортування пацієнта по місту</td><td>у межах міста</td><td class="sum">1200–1500 грн</td></tr>
+          <tr><td>Транспортування за межі міста</td><td>подача автомобіля</td><td class="sum">1000 грн</td></tr>
+          <tr><td>Кілометраж поза містом</td><td>розрахунок у дві сторони</td><td class="sum">25 грн/км</td></tr>
+          <tr><td>Перевезення за кордон</td><td>кілометраж</td><td class="sum">від 30 грн/км</td></tr>
+          <tr><td>Підйом або спуск сходами</td><td>за кожен поверх, до 100 кг</td><td class="sum">100 грн</td></tr>
+          <tr><td>Підйом або спуск сходами</td><td>за кожен поверх, 100–120 кг</td><td class="sum">150 грн</td></tr>
+          <tr><td>Підйом або спуск сходами</td><td>за кожен поверх, понад 120 кг</td><td class="sum">300 грн</td></tr>
+          <tr><td>Киснева підтримка</td><td>у межах міста</td><td class="sum">100–250 грн</td></tr>
+          <tr><td>Киснева підтримка</td><td>за містом, балон 10 л</td><td class="sum">250 грн</td></tr>
+          <tr><td>Супровід у лікарні</td><td>перша година</td><td class="sum">безкоштовно</td></tr>
+          <tr><td>Супровід у лікарні</td><td>кожна наступна година</td><td class="sum">500–800 грн</td></tr>
+          <tr><td>Виклик швидкої медичної допомоги</td><td>по місту або за місто</td><td class="sum">2500 грн</td></tr>
+          <tr><td>Обслуговування масових заходів</td><td>машина і бригада, за годину</td><td class="sum">1000 грн</td></tr>
+          <tr><td>Чергування медичного персоналу вдома</td><td>за 12 годин</td><td class="sum">3000 грн</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Прихованих доплат після перевезення немає. Якщо маршрут виявиться коротшим за розрахунковий, ви платите за фактичну відстань.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec">Автопарк і обладнання</h2>
+    <p>Чотири класи автомобілів під різні стани пацієнта. Який саме виїде — вирішує диспетчер після розмови про стан, а не наявність вільної машини.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th scope="col">Автомобіль</th><th scope="col">Для кого</th><th scope="col">Місткість</th></tr></thead>
+        <tbody>
+          <tr><td>Реанімобіль категорії «C»</td><td>Тяжкохворі пацієнти, далекі та закордонні маршрути</td><td>Бригада, пацієнт, 3 супроводжуючих, багаж</td></tr>
+          <tr><td>Швидка допомога категорії «B»</td><td>Пацієнти середньої тяжкості, закордонні поїздки</td><td>Бригада, пацієнт, 2 супроводжуючих, багаж</td></tr>
+          <tr><td>Реанімобіль категорії «B»</td><td>Міські перевезення й далекі відстані</td><td>Бригада, пацієнт, 2 супроводжуючих, багаж</td></tr>
+          <tr><td>Автомобіль категорії «A»</td><td>Переломи, серцево-судинні захворювання, перевезення по місту</td><td>Бригада, пацієнт, 2 супроводжуючих, багаж</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Що є в машині</h3>
+    <ul>
+      <li>монітор пацієнта — контроль тиску, пульсу й сатурації протягом усієї дороги;</li>
+      <li>апарат ЕКГ;</li>
+      <li>киснева підтримка з балонами, кількість яких рахують під довжину маршруту;</li>
+      <li>ноші з фіксацією, щит, м’які безкаркасні ноші для вузьких сходів;</li>
+      <li>складне крісло-каталка для під’їздів, де ноші не проходять;</li>
+      <li>сумка невідкладної допомоги з повною укладкою медикаментів.</li>
+    </ul>
+    <p><a href="https://med103.com/nash-atopark/">Фотографії автопарку</a> — на окремій сторінці.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec">Чому обирають Med103</h2>
+    <ul class="perks">
+      <li><b>Досвід із 2016 року</b>Понад 5000 перевезень: міста України, європейські клініки, повернення пацієнтів додому. Маршрути, які виконуються вперше, у нас майже не трапляються.</li>
+      <li><b>Лікарі, а не супровід «для галочки»</b>Лікар невідкладних станів, реаніматолог або фельдшер — за станом пацієнта. Водії мають окремий досвід перевезення лежачих.</li>
+      <li><b>Ціна до виїзду</b>Суму називають під час дзвінка. Прайс опублікований, доплат заднім числом немає.</li>
+      <li><b>Ліцензія на медичну практику</b>Служба працює офіційно, за напрямом «Невідкладна медична допомога», з договором і документами.</li>
+      <li><b>Готовність до складних маршрутів</b>Візи бригади для Великої Британії, обладнання для пацієнтів із великою вагою, бригада для психічних станів.</li>
+      <li><b>Українська й польська лінії</b>Номер у Польщі означає, що з європейського боку до нас додзвоняться без міжнародного тарифу.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec">Що кажуть пацієнти та їхні родини</h2>
+    <p>Нижче — витяги зі сторінки відгуків. Повні тексти й дати — <a href="https://med103.com/reviews/">там же</a>.</p>
+    <div class="revs">
+      <div class="rev">
+        <p>«Ми зіткнулись з проблемою транспортування з Англії, бо жодна служба не їздить до Великої Британії — потрібні візи для бригади. Але в цієї служби все є для в’їзду. Ви допомогли перевезти тяжко хворого після інсульту».</p>
+        <div class="who"><b>Світлана</b>Велика Британія — Україна</div>
+      </div>
+      <div class="rev">
+        <p>«Замовляли перевезти хворого з переломом хребта по місту Львів та підняти на 11 поверх без ліфта, бо ліфт маленький. Мого чоловіка потрібно було бережно перевезти та підняти. Все зробили якісно».</p>
+        <div class="who"><b>Сергій</b>Львів, підйом на поверх</div>
+      </div>
+      <div class="rev">
+        <p>«Ми замовили перевезення свого тата, який був на лікуванні в Німеччині. Ця служба приїхала до Німеччини за 12 годин — ми були вражені, що все так швидко».</p>
+        <div class="who"><b>Женя</b>Німеччина — Україна</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec" id="faq">Поширені запитання</h2>
+
+    <details class="faq" open>
+      <summary>Скільки коштує перевезення лежачого хворого?</summary>
+      <div class="a"><p>У межах міста 1200–1500 грн. За місто: подача автомобіля 1000 грн плюс 25 грн за кілометр із розрахунком у дві сторони. За кордон від 30 грн за кілометр. Підйом сходами рахується окремо за кожен поверх і залежить від ваги пацієнта: до 100 кг — 100 грн, 100–120 кг — 150 грн, понад 120 кг — 300 грн.</p></div>
+    </details>
+    <details class="faq">
+      <summary>Як швидко подадуть автомобіль?</summary>
+      <div class="a"><p>По місту протягом 30 хвилин. Для закордонного перевезення автомобіль виїжджає протягом 2 годин після того, як узгоджено маршрут і документи. Точний час диспетчер називає під час дзвінка, з урахуванням того, де зараз найближча вільна бригада.</p></div>
+    </details>
+    <details class="faq">
+      <summary>Пацієнту заборонили літак. Що робити?</summary>
+      <div class="a"><p>Саме для таких випадків існує наземне медичне транспортування. У літаку знижений тиск у салоні, обмежене положення тіла й неможливо возити кисень у потрібному обсязі — після інсульту, при травмах хребта чи на кисневій підтримці це небезпечно. Реанімобіль таких обмежень не має, а бригада залишається поруч усю дорогу.</p></div>
+    </details>
+    <details class="faq">
+      <summary>Чи возите пацієнтів із Великої Британії?</summary>
+      <div class="a"><p>Так. Для в’їзду до Британії бригаді потрібні візи, і в нашої бригади вони оформлені. Серед служб медичного транспортування це рідкість, тому британські маршрути ми виконуємо тоді, коли інші відмовляють.</p></div>
+    </details>
+    <details class="faq">
+      <summary>Чи є обмеження за вагою пацієнта?</summary>
+      <div class="a"><p>Ми виконували перевезення пацієнтки вагою понад 170 кг. Для цього потрібне медичне ліжко відповідного розміру й більша бригада. Вагу назвіть диспетчеру одразу: від неї залежить автомобіль, кількість людей і спосіб спуску сходами.</p></div>
+    </details>
+    <details class="faq">
+      <summary>Чи буде в дорозі кисень?</summary>
+      <div class="a"><p>Киснева підтримка є в кожному автомобілі. У межах міста вона коштує 100–250 грн, за містом — 250 грн за балон на 10 літрів. Кількість балонів на далекий маршрут розраховують заздалегідь, із запасом.</p></div>
+    </details>
+    <details class="faq">
+      <summary>Хто супроводжує пацієнта?</summary>
+      <div class="a"><p>Лікар невідкладних станів, реаніматолог або фельдшер — залежно від стану. Разом із ними їде водій, який має окремий досвід перевезення лежачих пацієнтів. Склад бригади визначають після розмови про стан, а не за наявністю вільних людей.</p></div>
+    </details>
+    <details class="faq">
+      <summary>Скільки супроводжуючих може поїхати з пацієнтом?</summary>
+      <div class="a"><p>Від двох до трьох осіб разом із багажем, залежно від автомобіля. Найбільша місткість у реанімобіля категорії «C»: бригада, пацієнт, троє супроводжуючих і речі.</p></div>
+    </details>
+    <details class="faq">
+      <summary>Чи піднімете пацієнта на поверх без ліфта?</summary>
+      <div class="a"><p>Так. Ми піднімали пацієнтів на одинадцятий поверх у будинках, де ліфт не вміщає ноші. Для цього є складне крісло-каталка й м’які безкаркасні ноші. Про поверх, ліфт і його розмір скажіть одразу — бригада візьме потрібне обладнання.</p></div>
+    </details>
+    <details class="faq">
+      <summary>Які документи потрібні для перевезення за кордон?</summary>
+      <div class="a"><p>Паспорт пацієнта, медична виписка з діагнозом і призначеннями, за наявності — направлення до клініки, куди він їде. Точний перелік залежить від країни, і диспетчер називає його під час узгодження маршруту.</p></div>
+    </details>
+    <details class="faq">
+      <summary>Чи працюєте вночі та у свята?</summary>
+      <div class="a"><p>Цілодобово, без вихідних і святкових днів. Диспетчер на лінії о будь-якій годині — і вночі виклики надходять не рідше, ніж удень.</p></div>
+    </details>
+    <details class="faq">
+      <summary>Чи можна оплатити безготівково?</summary>
+      <div class="a"><p>Так. Для організацій, лікарень і пансіонатів працюємо за договором із безготівковим розрахунком і закривальними документами. Приватним замовникам доступні готівка, картка й переказ.</p></div>
+    </details>
+    <details class="faq">
+      <summary>Чи перевозите пацієнтів із психічними розладами?</summary>
+      <div class="a"><p>Так, для цього виїжджає бригада, підготовлена саме до таких станів. Про діагноз і поведінку пацієнта скажіть заздалегідь: від цього залежить склад бригади й побудова маршруту.</p></div>
+    </details>
+    <details class="faq">
+      <summary>Чим ви відрізняєтеся від виклику на 103?</summary>
+      <div class="a"><p>103 — екстрена служба: вона їде на життєзагрозливі стани, безкоштовно й за жорсткими критеріями. Ми возимо планово й на далекі відстані: виписка додому, переведення між лікарнями, дорога до європейської клініки, доставка на обстеження. При підозрі на інфаркт, інсульт чи зупинку серця телефонуйте на 103 у першу чергу.</p></div>
+    </details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="leadform" id="zayavka">
+      <h2 class="sec" style="margin-top:0">Залишити заявку</h2>
+      <p>Якщо телефонувати незручно — залиште номер, і диспетчер передзвонить. Консультація безкоштовна, зокрема щодо документів на закордонний маршрут.</p>
+      <form onsubmit="return false">
+        <div class="row">
+          <input type="text" name="name" placeholder="Ваше ім’я" aria-label="Ваше ім’я" autocomplete="name">
+          <input type="tel" name="phone" placeholder="Телефон" aria-label="Телефон" autocomplete="tel">
+          <button class="btn btn-primary" type="submit">Надіслати</button>
+        </div>
+        <p class="hint">Демо-макет: форма не надсилає дані. Під час впровадження заявки мають іти на пошту диспетчерської та в CRM, поле «Телефон» — обов’язкове.</p>
+      </form>
+      <div class="byline">
+        <b>Матеріал перевірив:</b> <span class="fill">ПІБ лікаря</span>, <span class="fill">посада</span> · <b>Оновлено:</b> серпень 2026
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Зателефонуйте — і дорога перестане бути вашою проблемою</h2>
+    <p>Med103 перевозить лежачих і тяжкохворих пацієнтів по містах України, між областями та до європейських клінік. Реанімобілі з медичною бригадою, робота цілодобово, ціна відома до виїзду.</p>
+    <a class="phone" href="tel:+380738870303">+38 (073) 887-03-03</a>
+    <div class="btns">
+      <a class="btn btn-primary" href="tel:+380738870303">Зателефонувати</a>
+      <a class="btn btn-ghost" href="#zayavka">Залишити заявку</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Med103</h4>
+        <p style="margin:0 0 10px"><a href="tel:+380738870303" style="color:#fff;font-size:20px;font-weight:800">+38 (073) 887-03-03</a><br><span style="font-size:13px">Україна, цілодобово</span></p>
+        <p style="margin:0 0 10px"><a href="tel:+48571491330" style="color:#fff;font-size:18px;font-weight:700">+48 (57) 149-13-30</a><br><span style="font-size:13px">Польща</span></p>
+        <p style="margin:0"><a href="mailto:ambulance.med103@gmail.com">ambulance.med103@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Послуги</h4>
+        <ul>
+          <li><a href="https://med103.com/services/perevezennya-hvoryh-za-kordon/">Перевезення за кордон</a></li>
+          <li><a href="https://med103.com/services/perevezennya-tyazhko-hvoryh/">Між містами України</a></li>
+          <li><a href="https://med103.com/services/transportuvannya-reanimobilem/">Реанімобіль</a></li>
+          <li><a href="https://med103.com/services/evakuacziya-hvoryh/">Евакуація хворих</a></li>
+          <li><a href="https://med103.com/services/dostavka-pacziyentiv-na-obstezhennya/">Доставка на обстеження</a></li>
+          <li><a href="https://med103.com/services/medychne-transportuvannya-ditej-ta-novonarodzhenyh/">Перевезення дітей</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Компанія</h4>
+        <ul>
+          <li><a href="https://med103.com/price/">Ціни</a></li>
+          <li><a href="https://med103.com/nash-atopark/">Автопарк</a></li>
+          <li><a href="https://med103.com/reviews/">Відгуки</a></li>
+          <li><a href="https://med103.com/blog/">Блог</a></li>
+          <li><a href="https://med103.com/about/">Про нас</a></li>
+          <li><a href="https://med103.com/contacts/">Контакти</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 Med103 · Демонстраційний макет головної сторінки, підготовлений для узгодження.</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-primary" href="tel:+380738870303">Зателефонувати</a>
+  <a class="btn btn-ghost" href="#zayavka">Заявка</a>
+</div>
+
+</body>
+</html>
